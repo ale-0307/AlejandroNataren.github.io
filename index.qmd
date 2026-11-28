@@ -17,6 +17,6 @@ about:
 
 Hi! I’m Alejandro, an undergraduate studying Mechanical Engineering at the University of California Santa Barbara. I’m passionate about astronomy, aerospace, and turning ideas into practical, well-designed projects.
 
-Right now, I’m exploring **[specific interest or current project]** and building my skills in **[tool, language, or method]**. Outside the classroom, you can usually find me **[hobby or campus activity, e.g., hiking, playing intramural sports, or trying new coffee shops]**.
+Right now, I’m exploring Arduino and building my skills in CAD through SolidWorks. Outside the classroom, you can usually find me playing indoor volleyball, at the SHPE chapter meeting with Los Ingenieros, drawing and painting, and working out.
 
 Take a look at my recent work on the **Projects** page, or feel free to reach out—I’d love to connect!
