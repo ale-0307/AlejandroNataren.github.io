@@ -1,6 +1,6 @@
 ---
 title: "Alejandro Nataren"
-image: media/headshot.png
+image: media/headshot.jpg
 2toc: false
 about:
     template: jolla
